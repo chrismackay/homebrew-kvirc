@@ -1,6 +1,6 @@
 # KVIrc Homebrew tap
 
-Homebrew tap for [KVIrc](https://www.kvirc.net/), the Qt-based IRC client.
+Homebrew tap for [KVIrc](https://www.kvirc.net/), the Qt-based IRC client, for macOS and Linux.
 
 The `kvirc` cask in homebrew/cask was disabled on 2026-09-01 because the release
 DMG isn't signed and notarized, so it fails Homebrew's Gatekeeper check
@@ -16,7 +16,7 @@ For the current development version (built from master):
 
     brew install --HEAD kvirc/kvirc/kvirc
 
-To launch KVIrc from Finder, Launchpad or Spotlight, link the app into /Applications:
+On macOS, to launch KVIrc from Finder, Launchpad or Spotlight, link the app into /Applications:
 
     ln -sf "$(brew --prefix)/opt/kvirc/KVIrc.app" /Applications/KVIrc.app
 
@@ -29,7 +29,7 @@ To launch KVIrc from Finder, Launchpad or Spotlight, link the app into /Applicat
 ## Maintaining
 
 - `.github/workflows/tests.yml` runs `brew test-bot` on pull requests and builds
-  bottles on a macOS (Apple Silicon) runner.
+  bottles on macOS (Apple Silicon) and Linux runners.
 - After a pull request passes CI, run the **brew pr-pull** workflow from the
   Actions tab with the pull request number. It uploads the bottles as release
   assets and pushes the bottle commit to master.
